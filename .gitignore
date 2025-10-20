@@ -6,7 +6,6 @@
 .pnp.js
 /lib
 
-
 # testing
 /coverage
 
@@ -15,6 +14,10 @@
 /build
 # public
 .cache
+
+# ReactGrid specific build output
+reactgrid/dist/
+reactgrid/node_modules/.vite/
 
 # misc
 .DS_Store
